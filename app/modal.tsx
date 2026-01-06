@@ -4,7 +4,7 @@ import { View } from "react-native";
 export default function Modal() {
   return (
     <View style={{ flex: 1, backgroundColor: "#fff" }}>
-      <Host style={{ flex: 1 }}>
+      <Host style={{ flex: 1, height: 300 }}>
         <Form>
           <Section>
             <Text>123</Text>
